@@ -88,6 +88,12 @@
 ### Standard Deviation
 `stdev(series: Array<number>, window: number) -> Array<number>`
 
+### Stochastic Oscillator (Fast)
+`let stochFat = stoch($high, $low, $close, window, signal, 1)`
+
+### Stochastic Oscillator (Slow)
+`let stochFat = stoch($high, $low, $close, window, 3, 3)`
+
 ### Stochastic Oscillator (Full)
 `stoch($high: Array<number>, $low: Array<number>, $close: Array<number>, window: number, signal: number, smooth: number) -> { line: Array<number>, signal: Array<number> }`
 
